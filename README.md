@@ -37,22 +37,22 @@ Total: **83,447** lines of code across **495** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29,497 · **Forks**: 1,661 · **Open issues**: 296 · **Contributors**: 79
+- **Stars**: 29,519 · **Forks**: 1,663 · **Open issues**: 296 · **Contributors**: 79
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 1411 · **Open PRs**: 53 · **Closed issues**: 171 · **Open issues**: 125 · **Commits**: 4942
+- **Releases**: 103 · **Merged PRs**: 1411 · **Open PRs**: 54 · **Closed issues**: 171 · **Open issues**: 125 · **Commits**: 4942
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 66 | 26 | 1 | 13 | 53 |
-| last60d | 2026-09-30 | 1 | 116 | 26 | 2 | 17 | 185 |
-| 90d | 2026-08-31 | 2 | 170 | 29 | 9 | 27 | 247 |
-| last180d | 2026-06-02 | 7 | 345 | 33 | 18 | 32 | 565 |
-| 360d | 2025-12-04 | 17 | 778 | 42 | 53 | 41 | 1599 |
-| last720d | 2024-12-09 | 68 | 1281 | 52 | 145 | 105 | 4507 |
+| 30d | 2026-10-31 | 1 | 54 | 27 | 1 | 13 | 53 |
+| last60d | 2026-10-01 | 1 | 114 | 27 | 2 | 16 | 185 |
+| 90d | 2026-09-01 | 2 | 170 | 30 | 9 | 27 | 247 |
+| last180d | 2026-06-03 | 7 | 345 | 34 | 18 | 32 | 565 |
+| 360d | 2025-12-05 | 17 | 778 | 43 | 53 | 41 | 1599 |
+| last720d | 2024-12-10 | 68 | 1278 | 53 | 145 | 103 | 4501 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for repomix lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:27:36Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:16:32Z._
