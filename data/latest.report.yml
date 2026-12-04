@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.19.0"
   latestRelease: "v1.19.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T21:57:57Z
+  collectedAt: 2026-12-04T02:14:49Z
 timeline:
   created: 2024-07-13
   lastCommit: 2026-12-02
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-08
   lastPrerelease: 
 popularity:
-  star: 29584
+  star: 29600
   watcher: 74
-  fork: 1664
+  fork: 1668
   release: 103
   contributor: 79
-  pullRequest: 1736
+  pullRequest: 1737
   issue: 296
 language:
   TypeScript: 2380282
@@ -45,63 +45,63 @@ language:
 totalBytes: 2521609
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 1
-    mergedPR: 44
-    openPR: 31
+    mergedPR: 36
+    openPR: 29
     closedIssue: 1
-    openIssue: 13
+    openIssue: 11
     commit: 54
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 1
-    mergedPR: 109
-    openPR: 31
+    mergedPR: 108
+    openPR: 32
     closedIssue: 2
-    openIssue: 16
+    openIssue: 15
     commit: 186
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 2
-    mergedPR: 168
-    openPR: 34
+    mergedPR: 163
+    openPR: 35
     closedIssue: 9
     openIssue: 27
     commit: 248
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 7
-    mergedPR: 341
-    openPR: 38
+    mergedPR: 334
+    openPR: 39
     closedIssue: 18
     openIssue: 31
     commit: 566
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 17
-    mergedPR: 776
-    openPR: 47
+    mergedPR: 774
+    openPR: 48
     closedIssue: 53
     openIssue: 41
     commit: 1600
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 67
     mergedPR: 1279
-    openPR: 57
+    openPR: 58
     closedIssue: 145
     openIssue: 103
     commit: 4487
 total:
   release: 103
   mergedPR: 1412
-  openPR: 58
+  openPR: 59
   closedIssue: 171
   openIssue: 125
   commit: 4944
 ---
 path: /home/runner/.x-repo/github.com/yamadashy/repomix
-collectedAt: 2026-12-02T21:58:05Z
+collectedAt: 2026-12-04T02:14:54Z
 loc:
   TypeScript:
     code: 48586
