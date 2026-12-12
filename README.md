@@ -14,12 +14,12 @@ x install repomix
 
 ## Code insight
 
-Total: **82,088** lines of code across **495** files in the top 5 languages.
+Total: **82,441** lines of code across **495** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | TypeScript | 49,022 | 6,310 | 7,749 | 388 |
-| Json | 31,138 | 0 | 0 | 67 |
+| Json | 31,491 | 0 | 0 | 67 |
 | Xml | 308 | 0 | 24 | 4 |
 | JavaScript | 234 | 82 | 50 | 14 |
 | Vue | 208 | 3 | 42 | 22 |
@@ -33,26 +33,35 @@ Total: **82,088** lines of code across **495** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.19.0` (2026-11-08)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-12
 
 ## Popularity
 
-- **Stars**: 29,823 · **Forks**: 1,687 · **Open issues**: 299 · **Contributors**: 80
+- **Stars**: 29,850 · **Forks**: 1,689 · **Open issues**: 299 · **Contributors**: 80
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 1427 · **Open PRs**: 58 · **Closed issues**: 171 · **Open issues**: 128 · **Commits**: 4986
+- **Releases**: 103 · **Merged PRs**: 1430 · **Open PRs**: 64 · **Closed issues**: 171 · **Open issues**: 128 · **Commits**: 4992
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 38 | 27 | 1 | 10 | 53 |
-| last60d | 2026-10-12 | 1 | 113 | 34 | 2 | 17 | 201 |
-| 90d | 2026-09-12 | 2 | 165 | 37 | 9 | 30 | 260 |
-| last180d | 2026-06-14 | 7 | 338 | 39 | 18 | 33 | 564 |
-| 360d | 2025-12-16 | 15 | 778 | 47 | 52 | 44 | 1561 |
-| last720d | 2024-12-21 | 67 | 1292 | 56 | 142 | 103 | 4527 |
+| 30d | 2026-11-12 | 0 | 41 | 32 | 1 | 9 | 56 |
+| last60d | 2026-10-13 | 1 | 116 | 40 | 2 | 17 | 204 |
+| 90d | 2026-09-13 | 2 | 167 | 43 | 9 | 30 | 263 |
+| last180d | 2026-06-15 | 7 | 339 | 45 | 18 | 33 | 567 |
+| 360d | 2025-12-17 | 14 | 781 | 53 | 51 | 44 | 1564 |
+| last720d | 2024-12-22 | 67 | 1294 | 62 | 142 | 103 | 4533 |
+
+## Distribution status
+
+Reported by **8** distros on [repology.org](https://repology.org/project/repomix). **2** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `1.19.0` | ✅ latest |
+| Nix unstable | `1.18.0` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for repomix lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:15:17Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:01:02Z._
