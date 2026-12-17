@@ -14,11 +14,11 @@ x install repomix
 
 ## Code insight
 
-Total: **83,692** lines of code across **506** files in the top 5 languages.
+Total: **84,226** lines of code across **510** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 50,230 | 6,546 | 7,897 | 399 |
+| TypeScript | 50,764 | 6,606 | 7,977 | 403 |
 | Json | 31,534 | 0 | 0 | 67 |
 | Xml | 308 | 0 | 24 | 4 |
 | JavaScript | 234 | 82 | 50 | 14 |
@@ -37,22 +37,22 @@ Total: **83,692** lines of code across **506** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 29,954 · **Forks**: 1,701 · **Open issues**: 301 · **Contributors**: 80
+- **Stars**: 29,973 · **Forks**: 1,705 · **Open issues**: 302 · **Contributors**: 82
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 1441 · **Open PRs**: 65 · **Closed issues**: 172 · **Open issues**: 129 · **Commits**: 5030
+- **Releases**: 103 · **Merged PRs**: 1445 · **Open PRs**: 61 · **Closed issues**: 173 · **Open issues**: 129 · **Commits**: 5044
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 40 | 29 | 2 | 5 | 70 |
-| last60d | 2026-10-17 | 1 | 122 | 41 | 2 | 18 | 225 |
-| 90d | 2026-09-17 | 2 | 178 | 44 | 10 | 31 | 281 |
-| last180d | 2026-06-19 | 6 | 343 | 45 | 17 | 34 | 568 |
-| 360d | 2025-12-21 | 14 | 785 | 54 | 52 | 45 | 1554 |
-| last720d | 2024-12-26 | 67 | 1304 | 63 | 143 | 104 | 4562 |
+| 30d | 2026-11-17 | 0 | 44 | 23 | 3 | 5 | 80 |
+| last60d | 2026-10-18 | 1 | 126 | 37 | 3 | 18 | 235 |
+| 90d | 2026-09-18 | 2 | 182 | 40 | 11 | 31 | 291 |
+| last180d | 2026-06-20 | 6 | 340 | 41 | 18 | 34 | 578 |
+| 360d | 2025-12-22 | 14 | 789 | 50 | 53 | 45 | 1564 |
+| last720d | 2024-12-27 | 67 | 1306 | 59 | 144 | 104 | 4575 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for repomix lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:25:57Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T07:15:48Z._
