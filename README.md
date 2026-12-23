@@ -37,31 +37,22 @@ Total: **87,542** lines of code across **516** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 30,058 · **Forks**: 1,717 · **Open issues**: 302 · **Contributors**: 84
+- **Stars**: 30,080 · **Forks**: 1,720 · **Open issues**: 304 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 1482 · **Open PRs**: 63 · **Closed issues**: 174 · **Open issues**: 128 · **Commits**: 5201
+- **Releases**: 103 · **Merged PRs**: 1482 · **Open PRs**: 64 · **Closed issues**: 174 · **Open issues**: 130 · **Commits**: 5201
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 73 | 23 | 2 | 4 | 189 |
-| last60d | 2026-10-23 | 1 | 160 | 39 | 4 | 17 | 323 |
-| 90d | 2026-09-23 | 1 | 197 | 40 | 5 | 21 | 386 |
-| last180d | 2026-06-25 | 6 | 376 | 43 | 18 | 32 | 678 |
-| 360d | 2025-12-27 | 13 | 823 | 52 | 53 | 44 | 1648 |
-| last720d | 2025-01-01 | 62 | 1325 | 61 | 144 | 101 | 4655 |
-
-## Distribution status
-
-Reported by **8** distros on [repology.org](https://repology.org/project/repomix). **2** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `1.19.0` | ✅ latest |
-| Nix unstable | `1.18.0` | ⚠️ outdated |
+| 30d | 2026-11-23 | 0 | 73 | 24 | 2 | 6 | 189 |
+| last60d | 2026-10-24 | 1 | 154 | 40 | 4 | 19 | 323 |
+| 90d | 2026-09-24 | 1 | 197 | 41 | 5 | 23 | 386 |
+| last180d | 2026-06-26 | 6 | 376 | 44 | 18 | 34 | 678 |
+| 360d | 2025-12-28 | 13 | 823 | 53 | 53 | 45 | 1648 |
+| last720d | 2025-01-02 | 62 | 1323 | 62 | 144 | 102 | 4650 |
 
 ## Improve this data
 
@@ -72,4 +63,4 @@ Install metadata for repomix lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:42:41Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:59:53Z._
