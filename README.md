@@ -14,11 +14,11 @@ x install repomix
 
 ## Code insight
 
-Total: **87,542** lines of code across **516** files in the top 5 languages.
+Total: **87,767** lines of code across **516** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 53,295 | 6,945 | 8,202 | 421 |
+| TypeScript | 53,520 | 6,966 | 8,232 | 421 |
 | Json | 31,724 | 0 | 0 | 67 |
 | Elixir | 316 | 6 | 71 | 5 |
 | Xml | 313 | 1 | 24 | 5 |
@@ -33,26 +33,26 @@ Total: **87,542** lines of code across **516** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.19.0` (2026-11-08)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-24
 
 ## Popularity
 
-- **Stars**: 30,096 · **Forks**: 1,725 · **Open issues**: 304 · **Contributors**: 84
+- **Stars**: 30,121 · **Forks**: 1,729 · **Open issues**: 304 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 103 · **Merged PRs**: 1482 · **Open PRs**: 64 · **Closed issues**: 174 · **Open issues**: 130 · **Commits**: 5201
+- **Releases**: 103 · **Merged PRs**: 1483 · **Open PRs**: 64 · **Closed issues**: 175 · **Open issues**: 129 · **Commits**: 5202
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 73 | 24 | 2 | 6 | 189 |
-| last60d | 2026-10-25 | 1 | 139 | 41 | 4 | 19 | 323 |
-| 90d | 2026-09-25 | 1 | 197 | 42 | 5 | 23 | 386 |
-| last180d | 2026-06-27 | 6 | 369 | 45 | 18 | 34 | 678 |
-| 360d | 2025-12-29 | 13 | 823 | 53 | 36 | 45 | 1648 |
-| last720d | 2025-01-03 | 62 | 1320 | 62 | 144 | 102 | 4645 |
+| 30d | 2026-11-25 | 0 | 72 | 21 | 2 | 6 | 190 |
+| last60d | 2026-10-26 | 1 | 140 | 40 | 5 | 18 | 324 |
+| 90d | 2026-09-26 | 1 | 192 | 41 | 6 | 21 | 387 |
+| last180d | 2026-06-28 | 6 | 366 | 44 | 18 | 33 | 679 |
+| 360d | 2025-12-30 | 13 | 816 | 53 | 37 | 44 | 1649 |
+| last720d | 2025-01-04 | 62 | 1312 | 62 | 145 | 101 | 4636 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for repomix lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:01:44Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:56:41Z._
