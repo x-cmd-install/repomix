@@ -1,0 +1,410 @@
+about:
+  description: "📦 Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. Perfect for when you need to feed your codebase to Large Language Models (LLMs) or other AI tools like Claude, ChatGPT, DeepSeek, Perplexity, Gemini, Gemma, Llama, Grok, and more."
+  license: MIT
+  homepage: https://repomix.com
+  head: 1521d7a
+  archived: false
+  latestVersion: "v1.20.0"
+  latestRelease: "v1.20.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T05:57:58Z
+timeline:
+  created: 2024-07-13
+  lastCommit: 2027-01-02
+  lastVersion: 2026-12-29
+  lastRelease: 2026-12-29
+  lastPrerelease: 
+popularity:
+  star: 30275
+  watcher: 71
+  fork: 1751
+  release: 104
+  contributor: 87
+  pullRequest: 2004
+  issue: 308
+language:
+  TypeScript: 3320747
+  Vue: 94677
+  Shell: 58741
+  JavaScript: 42764
+  HCL: 21666
+  CSS: 10437
+  Elixir: 7268
+  Dockerfile: 6673
+  Swift: 6125
+  C#: 4445
+  Dart: 3996
+  Rust: 3668
+  Lua: 3260
+  Ruby: 3094
+  Python: 2912
+  C: 2887
+  C++: 2073
+  Java: 2001
+  PHP: 1923
+  Go: 1341
+  Solidity: 1292
+  HTML: 1264
+  Kotlin: 1025
+  Nix: 914
+  Svelte: 216
+  SCSS: 172
+  Less: 148
+  Sass: 97
+  Perl: 77
+  PowerShell: 60
+  Scala: 52
+  Objective-C: 49
+  Haskell: 47
+  CMake: 45
+  MATLAB: 45
+  Makefile: 44
+  Prolog: 44
+  Batchfile: 43
+  Zig: 34
+  GDScript: 24
+  R: 23
+totalBytes: 3606413
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 227
+    openPR: 18
+    closedIssue: 5
+    openIssue: 7
+    commit: 750
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 271
+    openPR: 41
+    closedIssue: 10
+    openIssue: 16
+    commit: 833
+  last90d:
+    since: 2026-10-04
+    release: 2
+    mergedPR: 342
+    openPR: 42
+    closedIssue: 11
+    openIssue: 18
+    commit: 945
+  last180d:
+    since: 2026-07-06
+    release: 6
+    mergedPR: 509
+    openPR: 46
+    closedIssue: 21
+    openIssue: 30
+    commit: 1223
+  last360d:
+    since: 2026-01-07
+    release: 14
+    mergedPR: 953
+    openPR: 55
+    closedIssue: 41
+    openIssue: 41
+    commit: 2163
+  last720d:
+    since: 2025-01-12
+    release: 59
+    mergedPR: 1449
+    openPR: 64
+    closedIssue: 150
+    openIssue: 94
+    commit: 5299
+total:
+  release: 104
+  mergedPR: 1645
+  openPR: 66
+  closedIssue: 185
+  openIssue: 123
+  commit: 5962
+---
+path: /home/runner/.x-repo/github.com/yamadashy/repomix
+collectedAt: 2027-01-02T05:58:07Z
+loc:
+  TypeScript:
+    code: 65369
+    comments: 7029
+    blanks: 9356
+    files: 511
+  Json:
+    code: 36072
+    comments: 0
+    blanks: 0
+    files: 73
+  Tsx:
+    code: 2645
+    comments: 47
+    blanks: 134
+    files: 34
+  Hcl:
+    code: 611
+    comments: 14
+    blanks: 90
+    files: 10
+  JavaScript:
+    code: 353
+    comments: 86
+    blanks: 52
+    files: 24
+  Elixir:
+    code: 325
+    comments: 6
+    blanks: 71
+    files: 7
+  Xml:
+    code: 313
+    comments: 1
+    blanks: 24
+    files: 5
+  Vue:
+    code: 226
+    comments: 3
+    blanks: 46
+    files: 25
+  Yaml:
+    code: 220
+    comments: 47
+    blanks: 15
+    files: 10
+  Swift:
+    code: 219
+    comments: 50
+    blanks: 48
+    files: 10
+  Rust:
+    code: 183
+    comments: 13
+    blanks: 17
+    files: 8
+  Css:
+    code: 170
+    comments: 11
+    blanks: 26
+    files: 8
+  CSharp:
+    code: 169
+    comments: 44
+    blanks: 20
+    files: 14
+  Dart:
+    code: 155
+    comments: 37
+    blanks: 39
+    files: 12
+  Python:
+    code: 155
+    comments: 6
+    blanks: 46
+    files: 12
+  Ruby:
+    code: 122
+    comments: 43
+    blanks: 26
+    files: 10
+  Lua:
+    code: 118
+    comments: 4
+    blanks: 19
+    files: 11
+  C:
+    code: 101
+    comments: 44
+    blanks: 18
+    files: 6
+  Cpp:
+    code: 90
+    comments: 7
+    blanks: 3
+    files: 6
+  Java:
+    code: 88
+    comments: 22
+    blanks: 5
+    files: 6
+  Php:
+    code: 80
+    comments: 19
+    blanks: 11
+    files: 5
+  Kotlin:
+    code: 70
+    comments: 3
+    blanks: 19
+    files: 4
+  Sh:
+    code: 66
+    comments: 25
+    blanks: 11
+    files: 4
+  Solidity:
+    code: 66
+    comments: 1
+    blanks: 6
+    files: 3
+  Dockerfile:
+    code: 53
+    comments: 40
+    blanks: 32
+    files: 4
+  Go:
+    code: 49
+    comments: 18
+    blanks: 16
+    files: 6
+  Nix:
+    code: 33
+    comments: 1
+    blanks: 4
+    files: 2
+  Html:
+    code: 31
+    comments: 2
+    blanks: 0
+    files: 4
+  Svg:
+    code: 20
+    comments: 0
+    blanks: 0
+    files: 4
+  Toml:
+    code: 18
+    comments: 2
+    blanks: 2
+    files: 2
+  Jsx:
+    code: 12
+    comments: 11
+    blanks: 1
+    files: 3
+  Sass:
+    code: 9
+    comments: 2
+    blanks: 0
+    files: 2
+  CppHeader:
+    code: 7
+    comments: 5
+    blanks: 0
+    files: 3
+  CHeader:
+    code: 5
+    comments: 5
+    blanks: 0
+    files: 2
+  Less:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 1
+  ObjectiveC:
+    code: 5
+    comments: 0
+    blanks: 0
+    files: 2
+  Svelte:
+    code: 5
+    comments: 1
+    blanks: 0
+    files: 1
+  Bash:
+    code: 4
+    comments: 2
+    blanks: 0
+    files: 1
+  PowerShell:
+    code: 4
+    comments: 1
+    blanks: 0
+    files: 1
+  Zsh:
+    code: 4
+    comments: 1
+    blanks: 0
+    files: 1
+  Makefile:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Perl:
+    code: 3
+    comments: 1
+    blanks: 0
+    files: 2
+  Scala:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Sql:
+    code: 3
+    comments: 1
+    blanks: 0
+    files: 1
+  Batch:
+    code: 2
+    comments: 2
+    blanks: 0
+    files: 1
+  Ksh:
+    code: 2
+    comments: 1
+    blanks: 0
+    files: 1
+  CMake:
+    code: 1
+    comments: 1
+    blanks: 0
+    files: 1
+  GdScript:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Graphql:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Haskell:
+    code: 1
+    comments: 1
+    blanks: 0
+    files: 1
+  Protobuf:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  R:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Zig:
+    code: 1
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 44552
+    blanks: 22280
+    files: 487
+  Text:
+    code: 0
+    comments: 909
+    blanks: 151
+    files: 20
+total:
+  code: 124093
+  comments: 55898
+  blanks: 35062
+  files: 1378
+---
+
+---
